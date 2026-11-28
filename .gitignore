@@ -1,0 +1,8 @@
+# Build artifacts
+obj/
+*.o
+*.exe
+erl_hub
+
+# Runtime generated files
+*.bin
